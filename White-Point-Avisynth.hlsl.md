@@ -2,9 +2,13 @@ White Point Avisynth.hlsl
 
 Use in Avisynth as below:
 
+N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5)
+
 ***
 
 LoadPlugin("...\Shader-x64.dll")
+
+Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input.Shader("White Point Avisynth.hlsl",Param2="[<"x", 0, 1, 0.312727>],[<"y", 0, 1,0.329023>]f",Param3="[<"r", -1,255, -1>],[<"g", -1, 255, -1>],[<"b", -1, 255, -1>]f",Param4="[<"useRGB", 0, 1, 0>],[<"mode", 0, 10, 1>],[<"debug", 0, 2, 0>],[<"debugVal", 0, 1, 0.015>]f",Param5="[<"x1", 0,1, 0.312727>],[<"y1", 0, 1,0.329023>],[<"convertToThisWP", 0, 1,0>],[<"linear", 0, 1, 0>]f")
 
