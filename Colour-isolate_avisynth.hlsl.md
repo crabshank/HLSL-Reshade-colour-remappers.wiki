@@ -5,7 +5,7 @@ Use in Avisynth as below:
 N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5)
 
 ***
-
+```
 cd="C:\Program Files\AvsPmod"
 LoadPlugin(cd+"\plugins\AviSynthShader-1.6.5\Shader-x64.dll")
 Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
@@ -17,7 +17,7 @@ Input.Shader("Colour isolate_avisynth.hlsl",Param2="[<"hue", 0, 13, 1>],[<"split
 Input=ExecuteShader(last, Input)
 
 Input
-
+```
 ***
 
 hue - 0-13
