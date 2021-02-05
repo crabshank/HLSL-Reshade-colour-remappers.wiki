@@ -3,7 +3,7 @@ Use in Avisynth as below:
 N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5)
 
 ***
-
+```
 Input=...
  
 Input.Shader("Slide fields_avisynth.hlsl",Param2="[<"yInt", 0, 20, 0>],[<"yOff", 0, 10, 0>],[<"fieldShift", -20, 20, 0>],[<"debug", 0, 1, 0>]f")
@@ -11,7 +11,7 @@ Input.Shader("Slide fields_avisynth.hlsl",Param2="[<"yInt", 0, 20, 0>],[<"yOff",
 Input=ExecuteShader(last,Input)
 
 Input
-
+```
 ***
 
 yInt - thickness of the bars
