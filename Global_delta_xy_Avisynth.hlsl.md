@@ -16,8 +16,6 @@ Input.Shader("Global_delta_xy_Avisynth.hlsl",Param2="[<"av_g", 0, 1, 1>],[<"av_l
 
 Input=ExecuteShader(last, Input)
 ```
-***
-
 Input
 
 ***
@@ -127,5 +125,3 @@ pr_h - Violet__Purple
 pk_h - Magenta__Pink
 
 rp_h - Reddish_pink
-
-***
