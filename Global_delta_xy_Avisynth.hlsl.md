@@ -20,15 +20,27 @@ Input=ExecuteShader(last, Input)
 
 Input
 
+***
+
 av_g - avoid_grey: have less effect on low saturation areas
+
+***
 
 av_lg - avoid_light: have less effect on bright areas
 
+***
+
 dbg - activate debug mode to highlight areas of low saturation
+
+***
 
 dbg_v - highlight areas where saturation is less than this value if dbg==1
 
+***
+
 lin - assunme the input is linear rgb and output linear rgb
+
+***
 
 mde -
 
@@ -56,21 +68,35 @@ the colour space of the input:
 
 10 - DCI-P3 (D60/ACES)
 
+***
+
 dbg_t -
 
 0 - turn pixels where saturation is less than dbg_v black (if dbg==1)
 
 1 - turn pixels where saturation is less than dbg_v white(if dbg==1)
 
+***
+
 rd_d - increase/decrease red channel
+
+***
 
 gr_d - increase/decrease green channel
 
+***
+
 bl_d - increase/decrease blue channel
+
+***
 
 st_d - increase/decrease saturation channel
 
+***
+
 rgb_d - increase/decrease all rgb channels
+
+***
 
 Y_d - increase (xy/X)Y(Z) channel
 
@@ -101,3 +127,5 @@ pr_h - Violet__Purple
 pk_h - Magenta__Pink
 
 rp_h - Reddish_pink
+
+***
