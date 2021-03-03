@@ -36,7 +36,7 @@ dbg_v - highlight areas where saturation is less than this value if dbg==1
 
 ***
 
-lin - assunme the input is linear rgb and output linear rgb
+lin - assume the input is linear rgb and output linear rgb
 
 ***
 
