@@ -12,7 +12,7 @@ Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input=...
 
-Input.Shader("Global_delta_xy_Avisynth.hlsl",Param2="[<"av_g", 0, 1, 1>],[<"av_lg", 0, 1,0>],[<"dbg", 0, 1, 0>],[<"dbg_v", 0, 1,0.015>]f",Param3="[<"lin", 0, 1, 0>],[<"mde", 0, 10, 3>],[<"dbg_t", 0, 1, 0>]f",Param4="[<"rd_d", -1, 1, 0.0>],[<"gr_d", -1, 1, 0.0>],[<"bl_d", -1, 1, 0.0>]f",Param5="[<"st_d", -1, 1, 0.0>],[<"rgb_d", -1, 1, 0.0>],[<"Y_d", -1, 1, 0.0>]f",Param6="[<"rd_h", 0, 1, 1>],[<"og_h", 0, 1,1>],[<"yl_h", 0, 1,1>],[<"lm_h", 0, 1, 1>]f",Param7="[<"gr_h", 0, 1, 1>],[<"sg_h", 0, 1,1>],[<"cy_h", 0, 1,1>],[<"sb_h", 0, 1,1>]f",Param8="[<"bl_h", 0, 1, 1>],[<"pr_h", 0, 1,1>],[<"pk_h", 0, 1,1>],[<"rp_h", 0, 1,1>]f")
+Input.Shader("Global_delta_xy_Avisynth.hlsl",Param2="[<"av_g", 0, 1, 1>],[<"av_lg", 0, 1,0>],[<"dbg", 0, 2, 0>],[<"dbg_v", 0, 1,0.015>]f",Param3="[<"lin", 0, 1, 0>],[<"mde", 0, 10, 3>],[<"dbg_t", 0, 1, 0>]f",Param4="[<"rd_d", -1, 1, 0.0>],[<"gr_d", -1, 1, 0.0>],[<"bl_d", -1, 1, 0.0>]f",Param5="[<"st_d", -1, 1, 0.0>],[<"rgb_d", -1, 1, 0.0>],[<"Y_d", -1, 1, 0.0>]f",Param6="[<"rd_h", 0, 1, 1>],[<"og_h", 0, 1,1>],[<"yl_h", 0, 1,1>],[<"lm_h", 0, 1, 1>]f",Param7="[<"gr_h", 0, 1, 1>],[<"sg_h", 0, 1,1>],[<"cy_h", 0, 1,1>],[<"sb_h", 0, 1,1>]f",Param8="[<"bl_h", 0, 1, 1>],[<"pr_h", 0, 1,1>],[<"pk_h", 0, 1,1>],[<"rp_h", 0, 1,1>]f")
 
 Input=ExecuteShader(last, Input)
 ```
@@ -28,11 +28,15 @@ av_lg - avoid_light: have less effect on bright areas
 
 ***
 
-dbg - activate debug mode to highlight areas of low saturation
+dbg - 
+
+1: activate debug mode to highlight areas of low saturation
+
+2: activate debug mode to highlight areas of low saturation or low chroma (whichever's lower)
 
 ***
 
-dbg_v - highlight areas where saturation is less than this value if dbg==1
+dbg_v - highlight areas where saturation (or min(saturation,chroma), if dbg==2) is less than this value if dbg==1.
 
 ***
 
