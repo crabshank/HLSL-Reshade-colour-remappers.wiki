@@ -1,22 +1,22 @@
 Shortcuts:
 
-Ctrl + mousewheel (over window):
+* Ctrl + mousewheel (over window):
 
 Switch between fixed and free cursor modes.
 
-Ctrl + mouse move (over window) (if in fixed cursor mode):
+* Ctrl + mouse move (over window) (if in fixed cursor mode):
 
 Choose fixed cursor location; release Ctrl to set.
 
-Shift:
+* Shift:
 
 Copy RGB value displayed to clipboard
 
-Mousewheel scroll up / Shift + S:
+* Mousewheel scroll up / Shift + S:
 
 Increase sample square size
 
-Mousewheel scroll down / Shift + A:
+* Mousewheel scroll down / Shift + A:
 
 Decrease sample square size
 
