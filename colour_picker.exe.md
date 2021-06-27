@@ -4,7 +4,7 @@ Shortcuts:
 
 Switch between fixed and free cursor modes.
 
-* Ctrl + mouse move (over window) (if in fixed cursor mode):
+* Ctrl + Alt + mouse move (over window) (if in fixed cursor mode):
 
 Choose fixed cursor location; release Ctrl to set.
 
