@@ -3,7 +3,7 @@ This program monitors a pixel at a specific location for its colour.
 Shortcuts:
 
 * F2:
-Toggles the mode that makes holding Ctrl have any effect.
+Toggles the mode that makes holding Ctrl have any effect (on by default).
 
 * Ctrl:
 Changes the pixel that the program monitors for its colour (if the mode switched by F2 is activated).
