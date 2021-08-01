@@ -6,7 +6,7 @@ Shortcuts:
 Toggles the mode that makes holding Ctrl have any effect.
 
 * Ctrl:
-Changes the pixel that the program monitors for its colour.
+Changes the pixel that the program monitors for its colour (if the mode switched by F2 is activated).
 
 * Shift:
 Paste the current colour to the clipboard.
