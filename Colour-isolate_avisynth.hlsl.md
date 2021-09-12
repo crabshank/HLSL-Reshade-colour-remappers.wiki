@@ -2,7 +2,7 @@ Colour isolate_avisynth.hlsl
 
 Use in Avisynth as below:
 
-N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5)
+N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases](https://github.com/mysteryx93/AviSynthShader/releases)
 
 ***
 ```
