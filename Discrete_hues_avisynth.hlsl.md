@@ -4,7 +4,7 @@ Outputs a colour of a specific hue and specified value (outVal) to represent a p
 
 Use in Avisynth as below:
 
-N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5](https://github.com/mysteryx93/AviSynthShader/releases/tag/v1.6.5)
+N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases](https://github.com/mysteryx93/AviSynthShader/releases)
 
 ***
 ```
