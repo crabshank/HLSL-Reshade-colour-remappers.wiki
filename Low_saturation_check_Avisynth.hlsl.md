@@ -12,7 +12,7 @@ Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input=...
 
-Input.Shader("Low_saturation_check_Avisynth.hlsl",Param2="[<"satu", 0, 1, 0.015>],[<"blk", 0, 1,1>]f")
+Input.Shader("Low_saturation_check_Avisynth.hlsl",Param2="[<"grCol", 0, 2, 0>],[<"mtrc", 0, 1, 0>],[<"grynss", 0, 1, 0.015>]f")
 
 Input=ExecuteShader(last, Input)
 ```
@@ -20,11 +20,19 @@ Input
 
 ***
 
-satu - When the saturation of a pixel <= satu, it will turn the pixel black or white (according to blk)
+grCol -
+
+0/1/2: Black/Mid_grey/White (Colour to turn pixels with mtrc<=grynss)
 
 ***
 
-blk - 
+mtrc - 
 
-1/0: turn low saturation pixel black/white.
+0/1: saturation/min(chroma,saturation) (Metric to use)
+
+***
+
+grynss- 
+
+0-1: (Blacken/whiten pixels with mtrc<=grynss)
 
