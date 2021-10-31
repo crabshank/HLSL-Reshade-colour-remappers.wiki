@@ -1,3 +1,7 @@
+Use in Avisynth as below:
+
+N.B Get this plugin: [https://github.com/mysteryx93/AviSynthShader/releases](https://github.com/mysteryx93/AviSynthShader/releases)
+
 ```
 cd="C:\Program Files\AvsPmod"
 LoadPlugin(cd+"\plugins\AviSynthShader-1.6.5\Shader-x64.dll")
