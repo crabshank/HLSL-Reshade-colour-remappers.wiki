@@ -1,4 +1,4 @@
-This program monitors a pixel at a specific location for its colour.
+This program monitors a pixel at a specific location (to track cursor position, hold Ctrl with F2's mode off) for its colour.
 
 Shortcuts:
 
