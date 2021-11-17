@@ -1,8 +1,12 @@
 Global_delta_xy_Avisynth.hlsl
 
+***
+
 ### NOTE!
 
 Adjusting `st_d` with `lin` at 0 and 1 is a good way to tell if you should use linear settings for my plugins for your media.
+
+***
 
 Use in Avisynth as below:
 
