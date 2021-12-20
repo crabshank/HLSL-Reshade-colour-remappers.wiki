@@ -50,7 +50,9 @@ dbg_v - highlight areas where saturation (or min(saturation,chroma), if dbg==2) 
 
 lin -
 
-1 -> assume the input is linear rgb and output linear rgb
+0 -> Apply gamma correction based on 'mde'
+
+1 -> Assume the input is linear rgb and output linear rgb
 
 ***
 
