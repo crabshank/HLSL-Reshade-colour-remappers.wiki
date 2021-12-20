@@ -7,6 +7,7 @@ N.B.
 > * Standard definition British/French media -> Rec. 601 PAL
 > * Standard definition Japanese media -> Rec. 601 D93
 > * High definition (Japanese) media -> Rec. 709 (D93)
+> 
 > etc.
 
 
