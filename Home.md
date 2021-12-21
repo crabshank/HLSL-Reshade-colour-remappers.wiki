@@ -10,6 +10,7 @@ N.B.
 > 
 > etc.
 
+e.g. If you have media with colour bars (or some other reference for pure RGB), select a colour space (to conver the media to) in 'xy primaries' and adjust the parameters until the RGB values have hues of 0/120/240° respectively.
 
 * It is possible to use Reshade in real-time, on any window or the desktop, using OBS.
 
