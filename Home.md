@@ -15,3 +15,5 @@ e.g. If you have media with colour bars (or some other reference for pure RGB), 
 * It is possible to use Reshade in real-time, on any window or the desktop, using OBS.
 
 * White point shaders convert to D65 for ****all**** colour spaces.
+
+* 'Global_delta_xy2.fx' has exactly the same code as 'Global_delta_xy.fx', just there if you need an extra layer of adjustments.
