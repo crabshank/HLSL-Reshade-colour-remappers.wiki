@@ -20,13 +20,19 @@ Input=ExecuteShader(last, Input)
 
 Input
 
-x/y - xy(Y) co-odinates for white point
+### x/y - 
 
-r/g/b - RGB value to turn greyscale
+xy(Y) co-odinates for white point
 
-useRGB - use r/g/b if 1, x/y if 0
+### r/g/b - 
 
-mode -
+RGB value to turn greyscale
+
+### useRGB - 
+
+use r/g/b if 1, x/y if 0
+
+### mode -
 
 the colour space of the input:
 
@@ -52,7 +58,7 @@ the colour space of the input:
 
 10 - DCI-P3 (D60/ACES)
 
-debug & debugVal -
+### debug & debugVal -
 
 0 - none
 
@@ -68,13 +74,13 @@ Value (HSV): 1-debugVal
 
 x1/y1 - Co-ordinated of the white point of the final output;
 
-convertToThisWP -
+### convertToThisWP -
 
 0 - Use D65
 
 1 - Use x1/y1
 
-linear -
+### linear -
 
 0 - Shader will process the data as if it were gamma-adjusted RGB
 
