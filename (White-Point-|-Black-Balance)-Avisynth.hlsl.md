@@ -1,4 +1,4 @@
-White Point Avisynth.hlsl
+(White Point | Black Balance) Avisynth.hlsl
 
 Use in Avisynth as below:
 
