@@ -11,4 +11,4 @@ Changes the pixel that the program monitors for its colour (if the mode switched
 * Shift:
 Paste the current colour to the clipboard.
 
-N.B. Source code in "colour_picker_cmd.cpp"
+N.B. Source code in "colour_picker(_cmd).cpp"
