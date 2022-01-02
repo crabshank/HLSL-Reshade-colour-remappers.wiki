@@ -21,4 +21,10 @@ Paste the current colour to the clipboard.
 * Alt + F2:
 Reset count of black pixels.
 
-N.B. Source code in "colour_picker(_cmd).c"
+***
+
+N.B. 
+
+* Source code in "colour_picker(_cmd).c"
+
+* Make sure to run the .exe as administrator! Otherwise the shortcuts won't work when the window is not in focus.
