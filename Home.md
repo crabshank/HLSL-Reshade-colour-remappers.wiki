@@ -17,3 +17,5 @@ e.g. If you have media with colour bars (or some other reference for pure RGB), 
 * White point shaders convert to D65 for ****all**** colour spaces.
 
 * 'Global_delta_xy2.fx' has exactly the same code as 'Global_delta_xy.fx', just there if you need an extra layer of adjustments.
+
+* Rec. 601 D93 and Rec. 601 NTSC have the same primaries.
