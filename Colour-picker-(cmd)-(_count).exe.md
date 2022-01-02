@@ -2,6 +2,8 @@ This program monitors a pixel at a specific location (to track cursor position, 
 
 Colour_picker_count.exe has a count of the number of black pixels on the screen and retains the colour at the tracked pixel location with the most black pixels. This is for specific use with the '2D' Reshade shaders, to keep tack of the best white point using the blackout debug option. 
 
+***
+
 Shortcuts:
 
 * F2:
