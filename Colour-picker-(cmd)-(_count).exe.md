@@ -22,7 +22,7 @@ Paste the current colour to the clipboard.
 
 Hold alt to stop the count of black pixels.
 
-* Alt + F2:
+* F7:
 Reset count of black pixels.
 
 ***
