@@ -1,0 +1,1 @@
+Gives the average colour of a nxn square of pixels around the cursor.
