@@ -18,6 +18,10 @@ Paste the current colour to the clipboard.
 ***
 ### Colour_picker_count only:
 
+* Alt:
+
+Hold alt to stop the count of black pixels.
+
 * Alt + F2:
 Reset count of black pixels.
 
