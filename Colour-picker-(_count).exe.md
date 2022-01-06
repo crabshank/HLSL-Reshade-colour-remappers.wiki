@@ -30,6 +30,8 @@ Reset count of black pixels.
 
 N.B. 
 
-* Source code in "colour_picker(_cmd).c"
+* Source code in "colour_picker(_count).c"
 
 * Make sure to run the .exe as administrator! Otherwise the shortcuts won't work when the window is not in focus.
+
+* If started with display scaling active, it will adjust to it, but if display scaling is changed whilst it is running then it will not re-adjust.
