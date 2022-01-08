@@ -34,4 +34,4 @@ N.B.
 
 * Make sure to run the .exe as administrator! Otherwise the shortcuts won't work when the window is not in focus.
 
-* If started with display scaling active, it will adjust to it, but if display scaling is changed whilst it is running then it will not re-adjust.
+* If started with display scaling active, it will adjust to it, but if display scaling is changed whilst it is running then click on the window and use the mousewheel to force the program to re-adjust.
