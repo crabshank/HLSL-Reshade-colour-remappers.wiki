@@ -2,7 +2,7 @@ Welcome to the Wiki!
 
 N.B. 
 
-* Many Reshade shaders will not work without "xyY_funcs.fxh"¬
+* Many Reshade shaders will not work without "xyY_funcs.fxh"!
 
 * Most colour correction shaders here ('_xy' ones) rely on you knowing the primaries (e.g. Rec601/709, sRGB etc.) of the source; if you do not know the primaries you can use the 'xy primaries' shader to adjust them to whatever looks right (even better if you have colour bars or some reference) or just guess based on which mode yields the best results when shaders are applied, or an educated guess e.g.:
 
