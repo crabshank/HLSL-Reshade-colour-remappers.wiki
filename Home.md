@@ -20,4 +20,18 @@ e.g. If you have media with colour bars (or some other reference for pure RGB), 
 
 * 'Global_delta_xy2.fx' has exactly the same code as 'Global_delta_xy.fx', just there if you need an extra layer of adjustments.
 
+***
+
 * Rec. 601 D93 and Rec. 601 NTSC have the same primaries.
+
+* DCI-P3 [(D60/ACES)] and Display P3 have the same primaries.
+
+Thus, if you have used 'White Point' to convert the below colour spaces to D65, for all shaders afterwards use the space after `->` below:
+
+* **Linear** DCI-P3 [(D60/ACES)] -> **Linear** Display P3 (The transfer functions are different)
+
+* Rec. 601 D93 -> Rec. 601 NTSC
+
+* Rec. 709 D93 -> Rec 709
+
+* Original NTSC -> Original NTSC D65
