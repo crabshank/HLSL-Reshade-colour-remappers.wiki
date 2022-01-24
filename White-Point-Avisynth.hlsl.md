@@ -12,7 +12,7 @@ Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input=...
 
-Input.Shader("White Point Avisynth.hlsl",Param2="[<"x", 0, 1, 0.312727>],[<"y", 0, 1,0.329023>]f",Param3="[<"r", -1,255, -1>],[<"g", -1, 255, -1>],[<"b", -1, 255, -1>]f",Param4="[<"useRGB", 0, 1, 0>],[<"mode", 0, 10, 1>],[<"debug", 0, 2, 0>],[<"debugVal", 0, 1, 0.015>]f",Param5="[<"x1", 0,1, 0.312727>],[<"y1", 0, 1,0.329023>],[<"convertToThisWP", 0, 1,0>],[<"linear", 0, 1, 0>]f")
+Input.Shader("White Point Avisynth.hlsl",Param2="[<"x", 0, 1, 0.312727>],[<"y", 0, 1,0.329023>]f",Param3="[<"r", -1,255, -1>],[<"g", -1, 255, -1>],[<"b", -1, 255, -1>]f",Param4="[<"useRGB", 0, 1, 0>],[<"mode", 0, 11, 1>],[<"debug", 0, 2, 0>],[<"debugVal", 0, 1, 0.015>]f",Param5="[<"x1", 0,1, 0.312727>],[<"y1", 0, 1,0.329023>],[<"convertToThisWP", 0, 1,0>],[<"linear", 0, 1, 0>]f")
 
 Input=ExecuteShader(last, Input)
 ```
@@ -57,6 +57,8 @@ the colour space of the input:
 9 - Rec. 709 D93 (Some Japanese media may use this)
 
 10 - DCI-P3 (D60/ACES)
+
+11 - Original NTSC D65
 
 ### debug & debugVal -
 
