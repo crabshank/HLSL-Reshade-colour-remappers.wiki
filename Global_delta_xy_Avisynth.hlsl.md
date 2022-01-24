@@ -82,6 +82,8 @@ the colour space of the input:
 
 10 - DCI-P3 (D60/ACES)
 
+11 - Original NTSC D65
+
 ***
 
 dbg_t -
