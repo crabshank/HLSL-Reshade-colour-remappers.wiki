@@ -12,7 +12,7 @@ Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input=...
 
-Input.Shader("Selective_hue_rotate_xy_avisynth.hlsl",Param2="[<"mde", 0, 10, 3>],[<"lin", 0, 1, 0>]f",Param3="[<"rd_hr", -180, 180, 0.00>],[<"og_hr", -180, 180, 0.00>],[<"yl_hr", -180,180,0.00>],[<"lm_hr", -180, 180, 0.00>]f",Param4="[<"gr_hr", -180, 180, 0.00>],[<"sg_hr", -180,180,0.00>],[<"cy_hr", -180,180,0.00>],[<"sb_hr", -180,180,0.00>]f",Param5="[<"bl_hr", -180,180,0.00>],[<"pr_hr", -180, 180, 0.00>],[<"pk_hr", -180,180,0.00>],[<"rp_hr", -180,180,0.00>]f")
+Input.Shader("Selective_hue_rotate_xy_avisynth.hlsl",Param2="[<"mde", 0, 11, 3>],[<"lin", 0, 1, 0>]f",Param3="[<"rd_hr", -180, 180, 0.00>],[<"og_hr", -180, 180, 0.00>],[<"yl_hr", -180,180,0.00>],[<"lm_hr", -180, 180, 0.00>]f",Param4="[<"gr_hr", -180, 180, 0.00>],[<"sg_hr", -180,180,0.00>],[<"cy_hr", -180,180,0.00>],[<"sb_hr", -180,180,0.00>]f",Param5="[<"bl_hr", -180,180,0.00>],[<"pr_hr", -180, 180, 0.00>],[<"pk_hr", -180,180,0.00>],[<"rp_hr", -180,180,0.00>]f")
 
 Input=ExecuteShader(last, Input)
 ```
@@ -46,6 +46,8 @@ the colour space of the input:
 9 - Rec. 709 D93 (Some Japanese media may use this)
 
 10 - DCI-P3 (D60/ACES)
+
+11 - Original NTSC D65
 
 ***
 
