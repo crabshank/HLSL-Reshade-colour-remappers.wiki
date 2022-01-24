@@ -20,7 +20,7 @@ Import(cd+"\plugins\AviSynthShader-1.6.5\Shader.avsi")
 
 Input=...
 
-Input.Shader("Global_delta_xy_Avisynth.hlsl",Param2="[<"av_g", 0, 1, 1>],[<"av_lg", 0, 1,0>],[<"dbg", 0, 2, 0>],[<"dbg_v", 0, 1,0.015>]f",Param3="[<"lin", 0, 1, 0>],[<"mde", 0, 10, 3>],[<"dbg_t", 0, 1, 0>]f",Param4="[<"rd_d", -1, 1, 0.000>],[<"gr_d", -1, 1, 0.000>],[<"bl_d", -1, 1, 0.000>]f",Param5="[<"st_d", -1, 1, 0.000>],[<"rgb_d", -1, 1, 0.000>],[<"Y_d", -1, 1, 0.000>]f",Param6="[<"rd_h", 0, 1, 1>],[<"og_h", 0, 1,1>],[<"yl_h", 0, 1,1>],[<"lm_h", 0, 1, 1>]f",Param7="[<"gr_h", 0, 1, 1>],[<"sg_h", 0, 1,1>],[<"cy_h", 0, 1,1>],[<"sb_h", 0, 1,1>]f",Param8="[<"bl_h", 0, 1, 1>],[<"pr_h", 0, 1,1>],[<"pk_h", 0, 1,1>],[<"rp_h", 0, 1,1>]f")
+Input.Shader("Global_delta_xy_Avisynth.hlsl",Param2="[<"av_g", 0, 1, 1>],[<"av_lg", 0, 1,0>],[<"dbg", 0, 2, 0>],[<"dbg_v", 0, 1,0.015>]f",Param3="[<"lin", 0, 1, 0>],[<"mde", 0, 11, 3>],[<"dbg_t", 0, 1, 0>]f",Param4="[<"rd_d", -1, 1, 0.000>],[<"gr_d", -1, 1, 0.000>],[<"bl_d", -1, 1, 0.000>]f",Param5="[<"st_d", -1, 1, 0.000>],[<"rgb_d", -1, 1, 0.000>],[<"Y_d", -1, 1, 0.000>]f",Param6="[<"rd_h", 0, 1, 1>],[<"og_h", 0, 1,1>],[<"yl_h", 0, 1,1>],[<"lm_h", 0, 1, 1>]f",Param7="[<"gr_h", 0, 1, 1>],[<"sg_h", 0, 1,1>],[<"cy_h", 0, 1,1>],[<"sb_h", 0, 1,1>]f",Param8="[<"bl_h", 0, 1, 1>],[<"pr_h", 0, 1,1>],[<"pk_h", 0, 1,1>],[<"rp_h", 0, 1,1>]f")
 
 Input=ExecuteShader(last, Input)
 ```
