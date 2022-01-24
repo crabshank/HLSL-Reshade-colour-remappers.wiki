@@ -9,7 +9,7 @@ Import(cd+"\plugins\AviSynthShader\Shader.avsi")
 
 Input=...
 
-Input.Shader("xy Primaries_Avisynth.hlsl",Param2="[<"to_r_x", 0, 1, 0.64>],[<"to_r_y", 0, 1, 0.33>]f",Param3="[<"to_g_x", 0, 1, 0.3>],[<"to_g_y", 0, 1, 0.6>]f",Param4="[<"to_b_x", 0, 1, 0.15>],[<"to_b_y", 0, 1, 0.06>]f",Param5="[<"mde", 0, 10, 1>],[<"lin", 0, 1, 0>]f")
+Input.Shader("xy Primaries_Avisynth.hlsl",Param2="[<"to_r_x", 0, 1, 0.64>],[<"to_r_y", 0, 1, 0.33>]f",Param3="[<"to_g_x", 0, 1, 0.3>],[<"to_g_y", 0, 1, 0.6>]f",Param4="[<"to_b_x", 0, 1, 0.15>],[<"to_b_y", 0, 1, 0.06>]f",Param5="[<"mde", 0, 11, 1>],[<"lin", 0, 1, 0>]f")
 
 Input=ExecuteShader(last, Input)
 
@@ -51,5 +51,7 @@ the colour space of the input:
 9 - Rec. 709 D93 (Some Japanese media may use this)
 
 10 - DCI-P3 (D60/ACES)
+
+11 - Original NTSC D65
 
 ***
